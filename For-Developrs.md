@@ -1,0 +1,1 @@
+This page shows how to add new commands, edit existing commands, and extend command functionality
