@@ -16,7 +16,7 @@ In order to customize the app display, you must create a new [discord applicatio
 
 > If you would like some preset customization, below is a registered application id with some assets already there to choose from.
 
-**Custom AppId**: 1504868170073247825
+**Custom AppId**: 1505957183668621392
 
 | AssetId    | |
 | -------- | ------- |
