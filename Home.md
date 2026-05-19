@@ -1,1 +1,23 @@
-:3
+Welcome! this is the how2basic of customization for [Vintage Story Presence](https://mods.vintagestory.at/vintagestorypresence)
+
+To start off with, this is the basic anatomy of Discord RPC
+<div align="center"><img width="900" alt="image" src="https://github.com/user-attachments/assets/cdd9b6bf-1537-4a39-b970-4ccd5bd784ab" /></div>
+
+The two most accessible options are `details` and `state`. There are a plethory of included options to choose from for creating your own RPC display!
+
+- `PlayerName`: Your character name that can be changed, not your unique player ID
+- `PlayerCount`: Current total online players
+- `PlayerCountFormatted`: lowk idk anymore i gotta clean this up ngl
+- `ServerName`: Server Name
+- `WorldName`: World Name
+- `PlayerMode`: The current player mode such as Singleplayer or Multiplayer
+- `PlayerModeFormatted`: If you are the only player, it will display "Solo", if more than 1, it will display "with x other(s)"
+- `GameMode`: The current gamemode such as Survival, Creative, etc.
+
+To use these options within your display, simply surround them with double brakets `This is me! {{PlayerName}}`. This will show `This is me! akross` for example.
+
+The only fields these text properties apply in are:
+- Details
+- State
+- Large Image Text (hover)
+- Small Image Text (hover)
