@@ -1,5 +1,9 @@
 Welcome! this is the how2basic of customization for [Vintage Story Presence](https://mods.vintagestory.at/vintagestorypresence)
 
+If you are a **server owner** or **modpack creator**, please navigate to either the [For Modpack Creators](https://github.com/akrossu/VintageStoryPresence/wiki/For-Modpack-Creators) section or [For Server Owners](https://github.com/akrossu/VintageStoryPresence/wiki/For-Server-Owners) for particular use cases.
+
+<br>
+
 To start off with, this is the basic anatomy of Discord RPC
 <div align="center"><img width="900" alt="image" src="https://github.com/user-attachments/assets/cdd9b6bf-1537-4a39-b970-4ccd5bd784ab" /></div>
 
