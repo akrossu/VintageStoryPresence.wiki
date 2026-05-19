@@ -20,7 +20,7 @@ The two most accessible options are `details` and `state`. There are a plethory 
 
 To use these options within your display, simply surround them with double brakets `This is me! {{PlayerName}}`. This will show `This is me! akross` for example.
 
-The only fields these text properties apply in are:
+The only fields these text properties apply to are:
 - Details
 - State
 - Large Image Text (hover)
