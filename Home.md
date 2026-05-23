@@ -9,13 +9,16 @@ To start off with, this is the basic anatomy of Discord RPC
 
 The two most accessible options are `details` and `state`. There are a plethory of included options to choose from for creating your own RPC display!
 
-- `PlayerName`: Your character name that can be changed, not your unique player ID
-- `PlayerCount`: Current total online players
-- `PlayerCountFormatted`: lowk idk anymore i gotta clean this up ngl
-- `ServerName`: Server Name
-- `WorldName`: World Name
+> [!IMPORTANT]  
+> New commands are still being added and will update, see [issue/8](https://github.com/akrossu/VintageStoryPresence/issues/8) to keep up with developments.
+
+- ~~`PlayerName`: Your character name that can be changed, not your unique player ID~~
+- ~~`ServerName`: Server Name~~
+- ~~`WorldName`: World Name~~
 - `PlayerMode`: The current player mode such as Singleplayer or Multiplayer
 - `PlayerModeFormatted`: If you are the only player, it will display "Solo", if more than 1, it will display "with x other(s)"
+- `PlayerCount`: Current total online players
+- `PlayerCountFormatted`: Redundant PlayerModeFormatted
 - `GameMode`: The current gamemode such as Survival, Creative, etc.
 
 To use these options within your display, simply surround them with double brakets `This is me! {{PlayerName}}`. This will show `This is me! akross` for example.
