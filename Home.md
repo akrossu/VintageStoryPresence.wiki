@@ -28,3 +28,6 @@ The only fields these text properties apply to are:
 - State
 - Large Image Text (hover)
 - Small Image Text (hover)
+
+> [!NOTE]  
+> Further support for parties is coming, but I want to add content and formatting first. (This also may come with server side support :3)
