@@ -31,3 +31,11 @@ The only fields these text properties apply to are:
 
 > [!NOTE]  
 > Further support for parties is coming, but I want to add content and formatting first. (This also may come with server side support :3)
+
+<br>
+
+<div align="center">
+
+Thank you for using the mod! ![](https://cdn.7tv.app/emote/01JF5DKZ8XEVT0QN3GH8F7ZGYX/1x.png)
+
+</div>
